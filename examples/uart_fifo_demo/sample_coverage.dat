@@ -1,0 +1,103 @@
+# SystemC::Coverage-3
+#
+# Copyright 2026 Google LLC
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#     http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+C 'fuart_tx_fifo.svl152n8ttogglepagev_toggle/uart_tx_fifooshift_reg_q[0]hTOP.uart_tx_fifo' 120
+C 'fuart_tx_fifo.svl154n8ttogglepagev_toggle/uart_tx_fifoobaud_cnt_q[0]hTOP.uart_tx_fifo' 400
+C 'fuart_tx_fifo.svl152n8ttogglepagev_toggle/uart_tx_fifooshift_reg_q[1]hTOP.uart_tx_fifo' 121
+C 'fuart_tx_fifo.svl154n8ttogglepagev_toggle/uart_tx_fifoobaud_cnt_q[1]hTOP.uart_tx_fifo' 401
+C 'fuart_tx_fifo.svl152n8ttogglepagev_toggle/uart_tx_fifooshift_reg_q[2]hTOP.uart_tx_fifo' 122
+C 'fuart_tx_fifo.svl154n8ttogglepagev_toggle/uart_tx_fifoobaud_cnt_q[2]hTOP.uart_tx_fifo' 402
+C 'fuart_tx_fifo.svl152n8ttogglepagev_toggle/uart_tx_fifooshift_reg_q[3]hTOP.uart_tx_fifo' 123
+C 'fuart_tx_fifo.svl154n8ttogglepagev_toggle/uart_tx_fifoobaud_cnt_q[3]hTOP.uart_tx_fifo' 403
+C 'fuart_tx_fifo.svl152n8ttogglepagev_toggle/uart_tx_fifooshift_reg_q[4]hTOP.uart_tx_fifo' 124
+C 'fuart_tx_fifo.svl154n8ttogglepagev_toggle/uart_tx_fifoobaud_cnt_q[4]hTOP.uart_tx_fifo' 404
+C 'fuart_tx_fifo.svl152n8ttogglepagev_toggle/uart_tx_fifooshift_reg_q[5]hTOP.uart_tx_fifo' 125
+C 'fuart_tx_fifo.svl154n8ttogglepagev_toggle/uart_tx_fifoobaud_cnt_q[5]hTOP.uart_tx_fifo' 405
+C 'fuart_tx_fifo.svl152n8ttogglepagev_toggle/uart_tx_fifooshift_reg_q[6]hTOP.uart_tx_fifo' 126
+C 'fuart_tx_fifo.svl154n8ttogglepagev_toggle/uart_tx_fifoobaud_cnt_q[6]hTOP.uart_tx_fifo' 406
+C 'fuart_tx_fifo.svl152n8ttogglepagev_toggle/uart_tx_fifooshift_reg_q[7]hTOP.uart_tx_fifo' 127
+C 'fuart_tx_fifo.svl154n8ttogglepagev_toggle/uart_tx_fifoobaud_cnt_q[7]hTOP.uart_tx_fifo' 407
+C 'fuart_tx_fifo.svl126n8ttogglepagev_toggle/uart_tx_fifootx_data_i[0]hTOP.uart_tx_fifo' 95
+C 'fuart_tx_fifo.svl126n8ttogglepagev_toggle/uart_tx_fifootx_data_i[1]hTOP.uart_tx_fifo' 96
+C 'fuart_tx_fifo.svl126n8ttogglepagev_toggle/uart_tx_fifootx_data_i[2]hTOP.uart_tx_fifo' 97
+C 'fuart_tx_fifo.svl126n8ttogglepagev_toggle/uart_tx_fifootx_data_i[3]hTOP.uart_tx_fifo' 98
+C 'fuart_tx_fifo.svl126n8ttogglepagev_toggle/uart_tx_fifootx_data_i[4]hTOP.uart_tx_fifo' 99
+C 'fuart_tx_fifo.svl126n8ttogglepagev_toggle/uart_tx_fifootx_data_i[5]hTOP.uart_tx_fifo' 100
+C 'fuart_tx_fifo.svl126n8ttogglepagev_toggle/uart_tx_fifootx_data_i[6]hTOP.uart_tx_fifo' 101
+C 'fuart_tx_fifo.svl126n8ttogglepagev_toggle/uart_tx_fifootx_data_i[7]hTOP.uart_tx_fifo' 102
+C 'fuart_tx_fifo.svl160n4tlinepagev_line/uart_tx_fifootx_ready_o_assignhTOP.uart_tx_fifo' 250
+C 'fuart_tx_fifo.svl161n4tlinepagev_line/uart_tx_fifootx_busy_o_assignhTOP.uart_tx_fifo' 250
+C 'fuart_tx_fifo.svl198n4tlinepagev_line/uart_tx_fifooST_IDLEhTOP.uart_tx_fifo' 180
+C 'fuart_tx_fifo.svl200n4tbranchpagev_branch/uart_tx_fifoo!fifo_emptyhTOP.uart_tx_fifo' 90
+C 'fuart_tx_fifo.svl205n4tlinepagev_line/uart_tx_fifooST_STARThTOP.uart_tx_fifo' 90
+C 'fuart_tx_fifo.svl207n4tbranchpagev_branch/uart_tx_fifoobaud_cnt_q == baud_div_ihTOP.uart_tx_fifo' 90
+C 'fuart_tx_fifo.svl211n4tlinepagev_line/uart_tx_fifooST_DATAhTOP.uart_tx_fifo' 720
+C 'fuart_tx_fifo.svl213n4tbranchpagev_branch/uart_tx_fifoobit_idx_q == 3'd7hTOP.uart_tx_fifo' 90
+C 'fuart_tx_fifo.svl223n4tlinepagev_line/uart_tx_fifooST_STOPhTOP.uart_tx_fifo' 90
+C 'fuart_tx_fifo.svl225n4tbranchpagev_branch/uart_tx_fifoobaud_cnt_q == baud_div_ihTOP.uart_tx_fifo' 90
+C 'fuart_tx_fifo.svl238n4tlinepagev_line/uart_tx_fifoorst_ni_inithTOP.uart_tx_fifo' 12
+C 'fuart_tx_fifo.svl245n4tlinepagev_line/uart_tx_fifoofifo_pop_loadhTOP.uart_tx_fifo' 90
+C 'fuart_tx_fifo.svl162n4texprpagev_expr/uart_tx_fifooparity_odd_i ? ~(^shift_reg_q) : (^shift_reg_q)hTOP.uart_tx_fifo' 0
+C 'fuart_tx_fifo.svl214n4tbranchpagev_branch/uart_tx_fifooparity_en_i ? ST_PARITY : ST_STOPhTOP.uart_tx_fifo' 0
+C 'fuart_tx_fifo.svl217n4tlinepagev_line/uart_tx_fifooST_PARITY parity_en_ihTOP.uart_tx_fifo' 0
+C 'fuart_tx_fifo.svl218n4tlinepagev_line/uart_tx_fifootx_serial_o = parity_bithTOP.uart_tx_fifo' 0
+C 'fuart_tx_fifo.svl128n4ttogglepagev_toggle/uart_tx_fifooparity_odd_ihTOP.uart_tx_fifo' 0
+C 'fuart_tx_fifo.svl194n4tbranchpagev_branch/uart_tx_fifooloopback_en_ihTOP.uart_tx_fifo' 0
+C 'fuart_tx_fifo.svl195n4tlinepagev_line/uart_tx_fifooloopback_en_i shift_reg_q[0]hTOP.uart_tx_fifo' 0
+C 'fuart_tx_fifo.svl129n4ttogglepagev_toggle/uart_tx_fifooloopback_en_ihTOP.uart_tx_fifo' 0
+C 'fuart_tx_fifo.svl192n4tbranchpagev_branch/uart_tx_fifoobreak_en_ihTOP.uart_tx_fifo' 0
+C 'fuart_tx_fifo.svl193n4tlinepagev_line/uart_tx_fifoobreak_en_i tx_serial_ohTOP.uart_tx_fifo' 0
+C 'fuart_tx_fifo.svl130n4ttogglepagev_toggle/uart_tx_fifoobreak_en_ihTOP.uart_tx_fifo' 0
+C 'fuart_tx_fifo.svl125n4ttogglepagev_toggle/uart_tx_fifootx_ready_ohTOP.uart_tx_fifo' 0
+C 'fuart_tx_fifo.svl174n4texprpagev_expr/uart_tx_fifootx_valid_i && !tx_ready_ohTOP.uart_tx_fifo' 0
+C 'fuart_tx_fifo.svl200n4tbranchpagev_branch/uart_tx_fifoofifo_full stall_holdhTOP.uart_tx_fifo' 0
+C 'fuart_tx_fifo.svl155n4ttogglepagev_toggle/uart_tx_fifoofifo_fullhTOP.uart_tx_fifo' 0
+C 'fuart_tx_fifo.svl229n4tbranchpagev_branch/uart_tx_fifootx_state_q default_recoveryhTOP.uart_tx_fifo' 0
+C 'fuart_tx_fifo.svl231n4tlinepagev_line/uart_tx_fifootx_frame_err_ohTOP.uart_tx_fifo' 0
+C 'fuart_tx_fifo.svl136n4ttogglepagev_toggle/uart_tx_fifootx_frame_err_ohTOP.uart_tx_fifo' 0
+C 'fuart_tx_fifo.svl47n8ttogglepagev_toggle/uart_fifo_ctrl__W8_D16owr_ptr_q[0]hTOP.uart_tx_fifo.u_fifo' 64
+C 'fuart_tx_fifo.svl47n16ttogglepagev_toggle/uart_fifo_ctrl__W8_D16ord_ptr_q[0]hTOP.uart_tx_fifo.u_fifo' 64
+C 'fuart_tx_fifo.svl48n8ttogglepagev_toggle/uart_fifo_ctrl__W8_D16ocount_q[0]hTOP.uart_tx_fifo.u_fifo' 64
+C 'fuart_tx_fifo.svl32n8ttogglepagev_toggle/uart_fifo_ctrl__W8_D16odbg_addr_i[0]hTOP.uart_tx_fifo.u_fifo' 16
+C 'fuart_tx_fifo.svl47n8ttogglepagev_toggle/uart_fifo_ctrl__W8_D16owr_ptr_q[1]hTOP.uart_tx_fifo.u_fifo' 65
+C 'fuart_tx_fifo.svl47n16ttogglepagev_toggle/uart_fifo_ctrl__W8_D16ord_ptr_q[1]hTOP.uart_tx_fifo.u_fifo' 65
+C 'fuart_tx_fifo.svl48n8ttogglepagev_toggle/uart_fifo_ctrl__W8_D16ocount_q[1]hTOP.uart_tx_fifo.u_fifo' 65
+C 'fuart_tx_fifo.svl32n8ttogglepagev_toggle/uart_fifo_ctrl__W8_D16odbg_addr_i[1]hTOP.uart_tx_fifo.u_fifo' 17
+C 'fuart_tx_fifo.svl47n8ttogglepagev_toggle/uart_fifo_ctrl__W8_D16owr_ptr_q[2]hTOP.uart_tx_fifo.u_fifo' 66
+C 'fuart_tx_fifo.svl47n16ttogglepagev_toggle/uart_fifo_ctrl__W8_D16ord_ptr_q[2]hTOP.uart_tx_fifo.u_fifo' 66
+C 'fuart_tx_fifo.svl48n8ttogglepagev_toggle/uart_fifo_ctrl__W8_D16ocount_q[2]hTOP.uart_tx_fifo.u_fifo' 66
+C 'fuart_tx_fifo.svl32n8ttogglepagev_toggle/uart_fifo_ctrl__W8_D16odbg_addr_i[2]hTOP.uart_tx_fifo.u_fifo' 18
+C 'fuart_tx_fifo.svl47n8ttogglepagev_toggle/uart_fifo_ctrl__W8_D16owr_ptr_q[3]hTOP.uart_tx_fifo.u_fifo' 67
+C 'fuart_tx_fifo.svl47n16ttogglepagev_toggle/uart_fifo_ctrl__W8_D16ord_ptr_q[3]hTOP.uart_tx_fifo.u_fifo' 67
+C 'fuart_tx_fifo.svl48n8ttogglepagev_toggle/uart_fifo_ctrl__W8_D16ocount_q[3]hTOP.uart_tx_fifo.u_fifo' 67
+C 'fuart_tx_fifo.svl32n8ttogglepagev_toggle/uart_fifo_ctrl__W8_D16odbg_addr_i[3]hTOP.uart_tx_fifo.u_fifo' 19
+C 'fuart_tx_fifo.svl53n4tlinepagev_line/uart_fifo_ctrl__W8_D16ofifo_empty_ohTOP.uart_tx_fifo.u_fifo' 200
+C 'fuart_tx_fifo.svl54n4tlinepagev_line/uart_fifo_ctrl__W8_D16ofifo_full_ohTOP.uart_tx_fifo.u_fifo' 200
+C 'fuart_tx_fifo.svl56n4tlinepagev_line/uart_fifo_ctrl__W8_D16ordata_ohTOP.uart_tx_fifo.u_fifo' 200
+C 'fuart_tx_fifo.svl64n4tlinepagev_line/uart_fifo_ctrl__W8_D16orst_nihTOP.uart_tx_fifo.u_fifo' 12
+C 'fuart_tx_fifo.svl76n4tbranchpagev_branch/uart_fifo_ctrl__W8_D16opush_i && !fifo_full_ohTOP.uart_tx_fifo.u_fifo' 90
+C 'fuart_tx_fifo.svl78n4tlinepagev_line/uart_fifo_ctrl__W8_D16owr_ptr_inchTOP.uart_tx_fifo.u_fifo' 90
+C 'fuart_tx_fifo.svl80n4tbranchpagev_branch/uart_fifo_ctrl__W8_D16opop_i && !fifo_empty_ohTOP.uart_tx_fifo.u_fifo' 90
+C 'fuart_tx_fifo.svl82n4tlinepagev_line/uart_fifo_ctrl__W8_D16ocount_dechTOP.uart_tx_fifo.u_fifo' 90
+C 'fuart_tx_fifo.svl99n4tbranchpagev_branch/uart_fifo_ctrl__W8_D16oDRAIN_NORMhTOP.uart_tx_fifo.u_fifo' 200
+C 'fuart_tx_fifo.svl100n4tbranchpagev_branch/uart_fifo_ctrl__W8_D16oDRAIN_ACTIVEhTOP.uart_tx_fifo.u_fifo' 14
+C 'fuart_tx_fifo.svl55n4texprpagev_expr/uart_fifo_ctrl__W8_D16oalmost_full_ohTOP.uart_tx_fifo.u_fifo' 0
+C 'fuart_tx_fifo.svl71n4tbranchpagev_branch/uart_fifo_ctrl__W8_D16opush_i && pop_i && !fifo_empty_o && !fifo_full_ohTOP.uart_tx_fifo.u_fifo' 0
+C 'fuart_tx_fifo.svl90n4tbranchpagev_branch/uart_fifo_ctrl__W8_D16oENABLE_DEBUG_PARITYhTOP.uart_tx_fifo.u_fifo' 0
+C 'fuart_tx_fifo.svl91n4tlinepagev_line/uart_fifo_ctrl__W8_D16odbg_parity_err_ohTOP.uart_tx_fifo.u_fifo' 0
+C 'fuart_tx_fifo.svl101n4tbranchpagev_branch/uart_fifo_ctrl__W8_D16odefault: drain_flush_activehTOP.uart_tx_fifo.u_fifo' 0
+C 'fuart_tx_fifo.svl108n4tlinepagev_line/uart_fifo_ctrl__W8_D16ounder_rsthTOP.uart_tx_fifo.u_fifo' 0
+C 'fuart_tx_fifo.svl111n4texprpagev_expr/uart_fifo_ctrl__W8_D16ofifo_full_o && fifo_empty_ohTOP.uart_tx_fifo.u_fifo' 0
+C 'fuart_tx_fifo.svl32n4ttogglepagev_toggle/uart_fifo_ctrl__W8_D16odbg_addr_i[15:4]hTOP.uart_tx_fifo.u_fifo' 0
