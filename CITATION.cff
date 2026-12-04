@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software in academic research or EDA workflows, please cite the accompanying arXiv preprint."
+title: "rtl-coverage-closure"
+type: software
+license: Apache-2.0
+repository-code: "https://github.com/google/rtl-coverage-closure"
+authors:
+  - family-names: "Mohan"
+    given-names: "Veni"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Mohan"
+      given-names: "Veni"
+  title: "Specification-Grounded Adaptive Triage and Formal Invariant Exclusion Synthesis for Autonomous Silicon Coverage Closure"
+  year: 2026
+  identifiers:
+    - type: other
+      value: "arXiv:2611.26815"
+      description: "arXiv preprint (cs.AR)"
+  url: "https://arxiv.org/abs/2611.26815"
