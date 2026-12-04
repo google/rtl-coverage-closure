@@ -220,10 +220,13 @@ If you use this framework in academic research or EDA workflows, please cite:
 
 ```bibtex
 @misc{mohan2026rtlcovclosure,
-  author       = {Mohan, Veni},
-  title        = {Specification-Grounded Adaptive Triage and Formal Invariant Exclusion Synthesis for Autonomous Silicon Coverage Closure},
-  year         = {2026},
-  howpublished = {arXiv preprint}
+  author        = {Mohan, Veni},
+  title         = {Specification-Grounded Adaptive Triage and Formal Invariant Exclusion Synthesis for Autonomous Silicon Coverage Closure},
+  year          = {2026},
+  eprint        = {2611.26815},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AR},
+  url           = {https://arxiv.org/abs/2611.26815}
 }
 ```
 
